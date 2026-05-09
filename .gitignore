@@ -1,0 +1,15 @@
+# Folders
+/build
+/dist
+/node_modules
+
+# Files
+/.env
+/.env.dev
+/.env.development
+
+# Extensions
+*.zip
+*.sqlite
+*.sql
+*.db

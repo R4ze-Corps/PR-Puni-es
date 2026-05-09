@@ -1,0 +1,74 @@
+{
+  "punishments": [
+    {
+      "id": 1,
+      "guildId": "1500607972605296713",
+      "userId": "1487470558227468288",
+      "moderatorId": "1311011330400190508",
+      "type": "ban",
+      "reason": "teste",
+      "duration": null,
+      "createdAt": "2026-05-09T23:14:21.994Z"
+    }
+  ],
+  "warnings": [
+    {
+      "id": 1,
+      "guildId": "1500607972605296713",
+      "userId": "1103832980218183760",
+      "moderatorId": "1311011330400190508",
+      "reason": "Pq eu quero",
+      "createdAt": "2026-05-09T22:08:36.345Z"
+    },
+    {
+      "id": 2,
+      "guildId": "1500607972605296713",
+      "userId": "1103832980218183760",
+      "moderatorId": "1311011330400190508",
+      "reason": "Pq sim uai",
+      "createdAt": "2026-05-09T22:36:17.796Z"
+    },
+    {
+      "id": 3,
+      "guildId": "1500607972605296713",
+      "userId": "1103832980218183760",
+      "moderatorId": "1311011330400190508",
+      "reason": "pq eu quis uai",
+      "createdAt": "2026-05-09T22:38:27.334Z"
+    },
+    {
+      "id": 4,
+      "guildId": "1500607972605296713",
+      "userId": "1103832980218183760",
+      "moderatorId": "1311011330400190508",
+      "reason": "Testando dnv affs",
+      "createdAt": "2026-05-09T22:44:32.805Z"
+    },
+    {
+      "id": 5,
+      "guildId": "1500607972605296713",
+      "userId": "1487470558227468288",
+      "moderatorId": "1311011330400190508",
+      "reason": "teste",
+      "createdAt": "2026-05-09T22:47:06.322Z"
+    },
+    {
+      "id": 6,
+      "guildId": "1500607972605296713",
+      "userId": "903119691491442788",
+      "moderatorId": "1311011330400190508",
+      "reason": "anti clt",
+      "createdAt": "2026-05-09T22:49:02.114Z"
+    },
+    {
+      "id": 8,
+      "guildId": "1500607972605296713",
+      "userId": "1103832980218183760",
+      "moderatorId": "1311011330400190508",
+      "reason": "Teste Final",
+      "createdAt": "2026-05-09T23:16:52.425Z"
+    }
+  ],
+  "nextPunishmentId": 2,
+  "nextWarningId": 9
+}
